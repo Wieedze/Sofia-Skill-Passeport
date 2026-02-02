@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Skill Passport
 
-## Getting Started
+> Verifiable skills on the blockchain. Built on Intuition L3.
 
-First, run the development server:
+## 🚀 Quick Start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+# Install dependencies
+pnpm install
+
+# Setup environment variables
+cp .env.example .env.local
+# Edit .env.local with your values
+
+# Run development server
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📖 Documentation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **[PLAN.md](./PLAN.md)** - Complete technical plan and architecture
+- **[ARCHITECTURE.md](./docs/ARCHITECTURE.md)** - Detailed architecture (coming soon)
+- **[VERIFICATION.md](./docs/VERIFICATION.md)** - Verification system (coming soon)
 
-## Learn More
+## 🏗️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Frontend**: Next.js 15, React 19, TypeScript
+- **Auth**: Privy (wallet authentication)
+- **Blockchain**: Wagmi v2, Viem, Intuition L3
+- **Data**: React Query, Apollo GraphQL
+- **Styling**: TailwindCSS, shadcn/ui
+- **Deployment**: Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📦 Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+skill-passport/
+├── app/              # Next.js app router
+├── components/       # React components
+├── hooks/            # Custom hooks
+├── lib/              # Services and utilities
+├── types/            # TypeScript types
+├── contracts/        # Smart contracts
+└── ABI/              # Contract ABIs
+```
 
-## Deploy on Vercel
+## 🔑 Environment Variables
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+# Privy
+NEXT_PUBLIC_PRIVY_APP_ID=
+NEXT_PUBLIC_PRIVY_CLIENT_ID=
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Intuition Blockchain
+NEXT_PUBLIC_CHAIN_ID=
+NEXT_PUBLIC_RPC_URL=
+NEXT_PUBLIC_CONTRACT_ADDRESS=
+NEXT_PUBLIC_GRAPHQL_ENDPOINT=
+
+# App
+NEXT_PUBLIC_APP_URL=https://skillpassport.io
+```
+
+## 🧪 Development
+
+```bash
+# Install dependencies
+pnpm install
+
+# Run dev server
+pnpm dev
+
+# Build for production
+pnpm build
+
+# Start production server
+pnpm start
+
+# Lint code
+pnpm lint
+```
+
+## 📝 License
+
+Private - All rights reserved
+
+## 🤝 Contributing
+
+This is a private project. For questions, contact the maintainer.
